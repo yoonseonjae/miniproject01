@@ -216,6 +216,16 @@ npm start                       # http://localhost:3000
 
 ---
 
+## 스크린샷
+<img width="1280" height="720" alt="screenshot01" src="https://github.com/user-attachments/assets/9a0eb9ac-78f4-498a-83d5-933f7e6b7761" />
+<img width="1280" height="720" alt="screenshot05" src="https://github.com/user-attachments/assets/2c1e6b35-960f-4936-a9db-9af34f176557" />
+<img width="1280" height="720" alt="screenshot04" src="https://github.com/user-attachments/assets/07590af4-f968-4891-ab69-6be2247f4945" />
+<img width="1280" height="720" alt="screenshot03" src="https://github.com/user-attachments/assets/713f24a4-7bcd-4aa6-8467-b5c12a512c42" />
+<img width="1280" height="720" alt="screenshot02" src="https://github.com/user-attachments/assets/99828940-1918-4ddf-a0d3-1d82fff68351" />
+
+
+---
+
 ## 기여
 - 이슈 및 풀 리퀘스트를 환영합니다.
 # miniproject01
