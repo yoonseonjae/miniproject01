@@ -1,0 +1,125 @@
+.page {
+  gap: 24px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.header p {
+  color: var(--ink-muted);
+}
+
+.primaryButton {
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: var(--brand);
+  color: #fff;
+  font-weight: 600;
+}
+
+.panel {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 18px;
+  box-shadow: var(--shadow-soft);
+}
+
+.assignmentList,
+.helpList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.assignmentItem,
+.helpItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+
+.assignmentItem span,
+.helpItem span {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.assignmentItem button,
+.helpItem button {
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--brand-alpha-15);
+  color: var(--brand-strong);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.profileGrid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.profileCard {
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+
+.profileCard h2 {
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+.profileRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--border);
+  font-size: 0.88rem;
+}
+
+.profileRow:last-child {
+  border-bottom: none;
+}
+
+.profileAction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+.profileAction button {
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: var(--brand);
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

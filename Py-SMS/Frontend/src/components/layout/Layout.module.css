@@ -1,0 +1,42 @@
+.layout {
+  --sidebar-width: 280px;
+  display: flex;
+  min-height: 100vh;
+  background: transparent;
+}
+
+.compact {
+  --sidebar-width: 84px;
+}
+
+.main {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  padding: 24px 28px 40px;
+  flex: 1;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--overlay);
+  z-index: 25;
+}
+
+@media (max-width: 1024px) {
+  .main {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 20px 16px 32px;
+  }
+}
